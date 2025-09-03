@@ -11,7 +11,7 @@ function App() {
           <BsFillEmojiSmileFill size={200}  className="m-auto"/>
           <h1 className="text-6xl">{value}</h1>
           <button className=" mt-11 rounded-2xl border-red-900 bg-black text-white px-20 py-5" onClick={()=>{
-          setValue("Why are you so beautyfull?")
+          setValue("Why are you so beautyful?")
         }}>Click me!</button>
         </div>
       </div>
